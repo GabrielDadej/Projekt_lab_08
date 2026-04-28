@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sklep Spożywczy - Lista Produktów</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Nasze Produkty</h1>
+        
+        <div id="product-list" class="grid">
+            <div class="product-card">
+                <h3>Chleb rzemieślniczy</h3>
+                <p>Cena: 6.50 zł</p>
+                <button onclick="addToCart('Chleb rzemieślniczy', 6.50)">Dodaj do koszyka</button>
+            </div>
+
+            <div class="product-card">
+                <h3>Mleko 3.2%</h3>
+                <p>Cena: 4.20 zł</p>
+                <button onclick="addToCart('Mleko 3.2%', 4.20)">Dodaj do koszyka</button>
+            </div>
+
+            <div class="product-card">
+                <h3>Kawa ziarnista 500g</h3>
+                <p>Cena: 35.00 zł</p>
+                <button onclick="addToCart('Kawa ziarnista 500g', 35.00)">Dodaj do koszyka</button>
+            </div>
+        </div>
+
+        <div class="navigation">
+            <a href="cart.html" class="btn-primary">Przejdź do koszyka 🛒</a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
